@@ -3,7 +3,11 @@ body {
     margin: 40px auto;
     font-family: sans-serif;
     background: white;
+<<<<<<< HEAD
     color: #555;
+=======
+    color: #222;
+>>>>>>> feature
 }
 h1 {
     color: white;
